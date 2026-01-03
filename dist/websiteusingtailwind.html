@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title> Tailwind Website</title>
+</head>
+<body class="bg-gray-900">
+    <!-- navbar section -->
+    <nav class=" w-full flex h-14 justify-between items-center px-4  bg-gray-900">
+        <div class="font-bold text-2xl text-white cursor-pointer hover:text-black">
+            SG Cafe
+        </div>
+
+        <ul class="md:flex hidden justify-between space-x-5 ml-5">
+            <li><a href="#home" class="text-white hover:text-gray-700">Home</a></li>
+            <li><a href="#menu" class="text-white hover:text-gray-700">Menu</a></li>
+            <li><a href="#topseller" class="text-white hover:text-gray-700">Topseller</a></li>
+            <li><a href="#contact" class="text-white hover:text-gray-700">Contact</a></li>
+        </ul>
+
+        <div class=" mr-4 hidden md:block px-5 py-3 font-bold bg-black rounded-xl text-white cursor-pointer">
+            Login
+        </div>
+
+<div class="md:hidden">
+    <a href="#" >&#8801;</a>
+</div>        
+    </nav>
+<!-- image section starting -->
+    <header class="w-full h-auto " id="home">
+        <img class="w-full h-[520px] md:block hidden  "
+        src="https://images.pexels.com/photos/2299028/pexels-photo-2299028.jpeg" alt="image1" srcset="">
+        <img class="w-full h-96 md:hidden block"
+         src="https://images.pexels.com/photos/2551794/pexels-photo-2551794.jpeg" alt="" srcset="">
+    </header>
+<!-- coffee section top sellers-->
+ <div class="w-full h-auto flex flex-wrap flex-col items-center justify-center" id="topseller">
+    <div class="w-full h-auto flex flex-wrap flex-col items-center justify-center">
+        <h1 class="text-4xl font-bold text-white">Welcome to SG Cafe</h1>
+        <p class="text-white mt-4">Enjoy the best coffee in town</p>
+        <div class="mt-3 w-48 h-2 border-b-4 border-indigo-700 rounded-lg hover:scale-150 hover:transition-shadow"></div>
+    </div>
+     <div class="w-full flex flex-wrap justify-evenly mt-2">
+        <div class="w-64 flex flex-col items-center mb-9 ">
+            <img  class="w-48 h-48 rounded-full" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6y3cT-dExLa-dqr59LUuztGugET709U7DxQ&s" alt="" srcset="">
+            <p class="uppercase font-bold text-xs md:text-2xl text-white">cappuccino</p>
+        </div>
+
+        <div class="w-64 flex flex-col items-center mb-9 ">
+            <img  class="w-48 h-48 rounded-full" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtKV5N8tIzFJAQ2TgmH-CmBvHuLsXOm6An_A&s" alt="" srcset="">
+            <p class="uppercase font-bold text-xs md:text-2xl text-white">espresso</p>
+        </div>
+
+           <div class="w-64 flex flex-col items-center mb-9 ">
+            <img  class="w-48 h-48 rounded-full" src="https://staresso.com/cdn/shop/articles/What_is_a_latte.jpg?v=1716606481" alt="" srcset="">
+            <p class="uppercase font-bold text-xs md:text-2xl text-white">latte</p>
+        </div>
+
+     </div>
+ </div>   
+ 
+ <!-- menu -->
+ <div class="w-full h-auto flex flex-wrap flex-col items-center justify-center" id="menu">
+    <div class="w-full h-auto flex flex-wrap flex-col items-center justify-center">
+        <h1 class="text-4xl font-bold text-white">Menu</h1>
+        <p class="text-white mt-4">Discover our delicious offerings</p>
+        <div class="mt-3 w-48 h-2 border-b-4 border-indigo-700 rounded-lg hover:scale-150 hover:transition-shadow"></div>
+    </div>
+     <div class="w-[70%] flex flex-wrap  justify-evenly mt-2 space-x-4">
+        <div class="w-64 flex flex-col items-center mb-9 border-white border-2 p-4 rounded-lg hover:scale-105 hover:transition-shadow">
+            <img  class="w-48 h-48 rounded-3xl" src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg" alt="" srcset="">
+            <p class="uppercase font-bold text-xs md:text-2xl text-white">mocha</p>
+            <p class="text-gray-500">Delicious mocha coffee</p>
+
+        </div>
+        <div class="w-64 flex flex-col items-center mb-9 border-white border-2 p-4 rounded-lg hover:scale-105 hover:transition-shadow">
+            <img  class="w-48 h-48 rounded-3xl" src="https://images.pexels.com/photos/374885/pexels-photo-374885.jpeg" alt="" srcset="">
+            <p class="uppercase font-bold text-xs md:text-2xl text-white">black coffee</p>
+            <p class="text-gray-500">Strong and bold black coffee</p>       
+        </div>
+        <div class="w-64 flex flex-col items-center mb-9 border-white border-2 p-4 rounded-lg hover:scale-105 hover:transition-shadow">
+            <img  class="w-48 h-48 rounded-3xl" src="https://images.pexels.com/photos/414645/pexels-photo-414645.jpeg" alt="" srcset="">
+            <p class="uppercase font-bold text-xs md:text-2xl text-white">iced coffee</p>
+            <p class="text-gray-500">Refreshing iced coffee</p>
+         
+        </div>
+
+        <div class="w-64 flex flex-col items-center mb-9 border-white border-2 p-4 rounded-lg hover:scale-105 hover:transition-shadow">
+            <img  class="w-48 h-48 rounded-3xl" src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg" alt="" srcset="">
+            <p class="uppercase font-bold text-xs md:text-2xl text-white">affogato</p>
+            <p class="text-gray-500">Coffee with a scoop of ice cream</p>
+        </div>
+        
+        <div class="w-64 flex flex-col items-center mb-9 border-white border-2 p-4 rounded-lg hover:scale-105 hover:transition-shadow">
+            <img  class="w-48 h-48 rounded-3xl" src="https://images.pexels.com/photos/374885/pexels-photo-374885.jpeg" alt="" srcset="">
+            <p class="uppercase font-bold text-xs md:text-2xl text-white">frappe</p>
+            <p class="text-gray-500">Blended iced coffee drink</p>
+        </div>
+
+        <div class="w-64 flex flex-col items-center mb-9 border-white border-2 p-4 rounded-lg hover:scale-105 hover:transition-shadow">
+            <img  class="w-48 h-48 rounded-3xl" src="https://images.pexels.com/photos/414645/pexels-photo-414645.jpeg" alt="" srcset="">
+            <p class="uppercase font-bold text-xs md:text-2xl text-white">cortado</p>
+            <p class="text-gray-500">Espresso cut with a small amount of warm milk</p>  
+</div>
+        </div>
+    </div>  
+<!-- footer -->
+<footer class="w-full bg-gray-600 flex flex-wrap flex-col px-5 md:flex-row justify-evenly items-center py-6 space-y-4 md:space-y-0" id>
+    <div>
+        <img class="h-24 w-24 rounded-full" src="https://images.pexels.com/photos/2374794/pexels-photo-2374794.jpeg" alt="" srcset="">
+        <p class="font-semibold text-xl text-white">SG Cafe</p>
+    </div>
+    <div>
+        <h2 class="font-semibold uppercase">Services</h2>
+        <div class="mt-1 w-24 border-indigo-700 border-b-4 h-3"></div>
+        <p>Delivery</p>
+        <p>Takeout</p>
+        <p>Catering</p>
+    </div>
+    
+    <div>
+        <h2 class="font-semibold uppercase">Contact Us</h2>
+        <div class="mt-1 w-24 border-indigo-700 border-b-4 h-3"></div>
+        <p>Email: sutman219@gmail.com</p>
+        <p>Phone: +123 456 7890</p>
+        <p>Address: 123 Coffee St, Caffeine City</p>
+    </div>
+
+    <div>
+        <h2 class="font-semibold uppercase">Follow Us</h2>
+        <div class="mt-1 w-24 border-indigo-700 border-b-4 h-3"></div>
+        <p>Facebook</p>
+        <p>Instagram</p>
+        <p>Twitter</p>
+</footer>
+</body>
+</html>
